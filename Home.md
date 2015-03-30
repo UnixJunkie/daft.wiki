@@ -43,16 +43,18 @@ ls interrogates the metadata server only.
 
 ### put
 
-put adds a file in the system, meaning that it distributes them between the repositories.
+put adds a file into the system (publish).
 
-The client cuts the file into chunks and distributes the chunks between repositories. It is somehow equivalent to a scatter operation. 
-
-In the same time, it gives localization information to the metadata server.
+The local DS to which the CLI is connected cuts the file into chunks and add them to the local
+datastore. Then it notifies the MDS about this file and its chunks.
+The operation may have to be rolled back on the DS side in case the
+MDS answers there is already such a file (filenames are unique).
 
 ### get
 
-get retrieves a file. The file is made of several chunks that are distributed between repositories. The metadata server know where these chunks are.
+get retrieves a file. The file is made of several chunks that are distributed between DSs.
+The metadata server know where these chunks are.
 
 As a consequence, the client must first ask the metadata server where the chunksare, and then download the chunks and assemble them.
-
-The communication operation between the client and the repositories is somehow equivalent to a gather.
+FBR: there is a use case which is inefficient in case all DSs ask for the them file.
+     Maybe we should query the MDS before each chunk, or at least before each few chunks.
