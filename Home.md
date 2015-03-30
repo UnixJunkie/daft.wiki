@@ -63,3 +63,10 @@ FBR: there is a use case which is inefficient in case all DSs ask for the them f
      (maybe an int) is increased.
      DS should be able to ask for a diff (if any) between the last state it knows about
      for a given file and the current one the MDS knows.
+
+### broadcast
+
+send a file to several hosts
+
+similar to several DSs asking for the same file at the same time, probably
+easier to implement efficiently since some very efficient algorithm can be used
