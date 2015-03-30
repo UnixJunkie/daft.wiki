@@ -22,4 +22,16 @@ catenate several files into one
 
 stop the system
 
+## architecture
+
+client, metadata server, repositories
+
 ## Implementation
+
+### put
+
+put adds a file in the system, meaning that it distributes them between the repositories.
+
+The client cuts the file into chunks and distributes the chunks between repositories. It is somehow equivalent to a scatter operation. 
+
+In the same time, it gives localization information to the metadata server.
