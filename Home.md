@@ -2,12 +2,14 @@ Welcome to the daft wiki!
 
 ## Semantics of the DAFT CLI commands
 
-ls
+### ls
 
-put
+### put
 
-get
+### get
 
-cat
+### cat
+
+### quit
 
 ## Implementation
