@@ -22,7 +22,7 @@ catenate several files into one
 
 stop the system
 
-## architecture
+## Architecture
 
 client, metadata server, repositories
 
@@ -35,3 +35,11 @@ put adds a file in the system, meaning that it distributes them between the repo
 The client cuts the file into chunks and distributes the chunks between repositories. It is somehow equivalent to a scatter operation. 
 
 In the same time, it gives localization information to the metadata server.
+
+### get
+
+get retrieves a file. The file is made of several chunks that are distributed between repositories. The metadata server know where these chunks are.
+
+As a consequence, the client must first ask the metadata server where the chunksare, and then download the chunks and assemble them.
+
+The communication operation between the client and the repositories is somehow equivalent to a gather.
