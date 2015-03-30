@@ -28,7 +28,12 @@ stop the system
 
 ## Architecture
 
-client, metadata server, repositories
+command line interface (CLI) started on demand with the command to execute,
+MDS to connect to (host, port) and local DS to connect to (host, port)
+
+metadata server (MDS), it is a daemon, only one
+
+data server (DS), it is a deamon, one per machine in the machines file
 
 ## Implementation
 
