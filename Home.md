@@ -28,6 +28,10 @@ client, metadata server, repositories
 
 ## Implementation
 
+### ls
+
+ls interrogates the metadata server only.
+
 ### put
 
 put adds a file in the system, meaning that it distributes them between the repositories.
