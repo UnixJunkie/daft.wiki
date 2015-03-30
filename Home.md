@@ -57,4 +57,9 @@ The metadata server know where these chunks are.
 
 As a consequence, the client must first ask the metadata server where the chunksare, and then download the chunks and assemble them.
 FBR: there is a use case which is inefficient in case all DSs ask for the them file.
-     Maybe we should query the MDS before each chunk, or at least before each few chunks.
+     Maybe we should query the MDS before each chunk, or at least every few chunks.
+     Maybe the MDS needs to be able to compute very fast delta of states.
+     As soon as a file has one more chunk available somewhere, the state of this file
+     (maybe an int) is increased.
+     DS should be able to ask for a diff (if any) between the last state it knows about
+     for a given file and the current one the MDS knows.
