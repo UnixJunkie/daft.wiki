@@ -2,6 +2,10 @@ Welcome to the daft wiki!
 
 ## Semantics of the DAFT CLI commands
 
+### start (implicit command)
+
+launch one MDS with a machines file, it will start all DSs for you via ssh then
+
 ### ls
 
 query the state of the system (list of files, list and placement of chunks)
