@@ -52,6 +52,11 @@ MDS answers there is already such a file (filenames are unique).
 
 ### get
 
+get = extract . fetch
+
+fetch = get file into the local DS (or fail) but don't extract it
+extract = extract a file from the local DS (default to soft link only, option for copy)
+
 get retrieves a file. The file is made of several chunks that are distributed between DSs.
 The metadata server know where these chunks are.
 
