@@ -14,9 +14,17 @@ query the state of the system (list of files, list and placement of chunks)
 
 add a file into the system
 
+### rput (remote put)
+
+put (local) then remote get
+
 ### get
 
 retrieve a file from the system
+
+### rget (remote get)
+
+the CLI asks a remote DS to get
 
 ### cat
 
