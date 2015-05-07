@@ -19,16 +19,20 @@ put (local) then remote get
 ### get
 
 retrieve a file from the system
+
 get = extract . fetch
+
 First you fetch the file to the local DS, then you extract it
 
 ### extract
 
-create a soft link to a file in the local data store
+Create a soft link to a file in the local data store.
+Soft linking is only OK for the Raw storage mode.
+Other storage modes will require more work (decompress or decrypt).
 
 ### fetch
 
-get with no extract at the end
+get but no extract at the end
 
 ### rget (remote get)
 
@@ -36,7 +40,8 @@ the CLI asks a remote DS to get
 
 ### cat
 
-catenate several files into one
+Catenate several files into one.
+Should be almost instantaneous since manipulates only metadata in the MDS.
 
 ### quit
 
