@@ -10,7 +10,7 @@ query the state of the system (list of files, list and placement of chunks)
 
 ### put
 
-add a file into the system
+add a local file into the system
 
 ### rput (remote put)
 
