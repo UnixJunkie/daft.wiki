@@ -21,6 +21,16 @@ put (local) then remote get
 ### get
 
 retrieve a file from the system
+get = extract . fetch
+First you fetch the file to the local DS, then you extract it
+
+### extract
+
+create a soft link to a file in the local data store
+
+### fetch
+
+get with no extract at the end
 
 ### rget (remote get)
 
