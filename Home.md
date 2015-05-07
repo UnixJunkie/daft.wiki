@@ -32,7 +32,7 @@ Other storage modes will require more work (decompress or decrypt).
 
 ### fetch
 
-get but no extract at the end
+Download file chunks to the local datastore.
 
 ### rget (remote get)
 
